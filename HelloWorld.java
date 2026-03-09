@@ -1,15 +1,17 @@
 /* 
-@version 2.0
-@autor Shourya
- */
-public class HelloWorld{
- public static void main(String args[]){
-     System.out.println("   ***   " + "  " + "   ***  " + "  " + " ****** " + "  " + "   *****");
-     System.out.println(" **   **" + "  " + "  **   **" + "  " + " **   **" + "  " + " **");
-     System.out.println("**     **" + "  " + "**     **" + "  " + "**   **" + "  "+ "**");
-     System.out.println("**     **" + "  " + "**     **" + "  " + "****** " + "  " + "  *****");
-     System.out.println("**     **" + "  " +  "**     **" + "  " + "**    " + "  " + "      **");
-     System.out.println(" **   **" + "  " + "  **   **" + "  " + " **    " + "  " + " **   **");
-     System.out.println("   ***   " + "  " + "   ***   " + "  " + "**    " + "  " + "  *****    ");
+@version 3.0
+@author Shourya
+*/
+
+public class HelloWorld {
+    public static void main(String args[]) {
+
+        System.out.println(String.join(" ","   ***   ","   ***   "," ****** ","  ***** "));
+        System.out.println(String.join(" "," **   ** ","  **   **"," **   ** "," **     "));
+        System.out.println(String.join(" ","**     **","**     **","**   ** "," **     "));
+        System.out.println(String.join(" ","**     **","**     **","******  ","  ***** "));
+        System.out.println(String.join(" ","**     **","**     **","**      ","      **"));
+        System.out.println(String.join(" "," **   ** ","  **   **"," **     "," **   **"));
+        System.out.println(String.join(" ","   ***   ","   ***   ","**      ","  ***** "));
     }
 }
